@@ -1,0 +1,12 @@
+Flask==3.0.1
+gunicorn==21.2.0
+
+numpy==1.26.4
+Pillow==10.2.0
+pytesseract==0.3.10
+opencv-python-headless==4.9.0.80
+
+SQLAlchemy==2.0.25
+psycopg2-binary==2.9.9
+python-dotenv
+requests==2.32.5

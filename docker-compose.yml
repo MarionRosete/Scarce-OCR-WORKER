@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  worker:
+    build: .
+    volumes:
+      - .:/app
+    command: gunicorn --reload -b :5003 app:app
+    ports:
+      - "5003:5003"
+    environment:
+      DB_URI: ${DB_URI}
